@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Plateforme - La Grande École du Numérique</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">La Plateforme_</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li>
+                <li><a href="ai-school.html" class="active">AI School</a></li>
+                <li><a href="cyber-security-school.html">Cyber Security</a></li>
+                <li><a href="coding-school.html">Coding School</a></li>
+                <li><a href="digital-lab.html">Digital Lab</a></li>
+                <li><a href="executive-education.html">Executive Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Page AI School -->
+    <div id="ai-school" class="page ai-school active">
+        <section class="school-header">
+            <div class="container">
+                <h1><i class="fas fa-robot"></i> AI School</h1>
+                <p>Plongez dans l'univers de l'Intelligence Artificielle et du Machine Learning</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Nos Formations IA</h2>
+                <div class="cards-grid">
+                    <div class="formation-card">
+                        <div class="formation-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Machine Learning Engineer</h3>
+                        <p>Maîtrisez les algorithmes d'apprentissage automatique et développez des modèles IA performants.</p>
+                        <strong>Durée: 24 mois | Niveau: Bac+5</strong>
+                    </div>
+                    <div class="formation-card">
+                        <div class="formation-icon"><i class="fas fa-eye"></i></div>
+                        <h3>Computer Vision</h3>
+                        <p>Spécialisez-vous dans la vision par ordinateur et le traitement d'images par IA.</p>
+                        <strong>Durée: 18 mois | Niveau: Bac+3</strong>
+                    </div>
+                    <div class="formation-card">
+                        <div class="formation-icon"><i class="fas fa-comments"></i></div>
+                        <h3>Natural Language Processing</h3>
+                        <p>Explorez le traitement du langage naturel et développez des chatbots intelligents.</p>
+                        <strong>Durée: 12 mois | Niveau: Bac+3</strong>
+                    </div>
+                </div>
+
+                <div class="video-container">
+                    <i class="fas fa-robot"></i>
+                    <p>Découvrez nos projets IA en vidéo</p>
+                </div>
+
+                <h2>Technologies Enseignées</h2>
+                <div class="tech">
+                    <div>
+                        <i class="fab fa-python" style="font-size: 2rem; color: #3776ab;"></i>
+                        <p>Python</p>
+                    </div>
+                    <div>
+                        <i class="fas fa-project-diagram" style="font-size: 2rem; color: #ff6b35;"></i>
+                        <p>TensorFlow</p>
+                    </div>
+                    <div>
+                        <i class="fas fa-fire" style="font-size: 2rem; color: #ee4c2c;"></i>
+                        <p>PyTorch</p>
+                    </div>
+                    <div>
+                        <i class="fas fa-chart-line" style="font-size: 2rem; color: #00d4ff;"></i>
+                        <p>Scikit-learn</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Formations</h4>
+                    <a href="ai-school.html">AI School</a>
+                    <a href="cyber-security-school.html">Cyber Security</a>
+                    <a href="coding-school.html">Coding School</a>
+                    <a href="digital-lab.html">Digital Lab</a>
+                    <a href="executive-education.html">Executive Education</a>
+                </div>
+                <div class="footer-section">
+                    <h4>À propos</h4>
+                    <a href="qui-sommes-nous.html">Qui sommes-nous</a>
+                    <a href="#">Nos valeurs</a>
+                    <a href="#">Notre équipe</a>
+                    <a href="#">Presse</a>
+                    <a href="#">Carrières</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Campus</h4>
+                    <a href="#">Marseille</a>
+                    <a href="#">Paris</a>
+                    <a href="#">Lyon</a>
+                    <a href="#">Toulouse</a>
+                    <a href="#">Lille</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="network">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="copy">&copy; 2025 La Plateforme. Tous droits réservés. | <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+        </div>
+    </footer>
+    
+    <script>
+        // Menu mobile
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Animations au scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.card, .stat, .formation-card');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('scroll-animate');
+                    setTimeout(() => {
+                        element.classList.add('visible');
+                    }, Math.random() * 300);
+                }
+            });
+        }
+
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const finalValue = stat.textContent;
+                const numericValue = parseInt(finalValue.replace(/[^0-9]/g, ''));
+                let currentValue = 0;
+                const increment = numericValue / 50;
+                const timer = setInterval(() => {
+                    currentValue += increment;
+                    if (currentValue >= numericValue) {
+                        currentValue = numericValue;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(currentValue) + finalValue.replace(/[0-9]/g, '');
+                }, 50);
+            });
+        }
+
+        const observerOptions = { threshold: 0.3, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    if (entry.target.classList.contains('stats')) animateStats();
+                }
+            });
+        }, observerOptions);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'all 0.8s ease';
+                observer.observe(section);
+            });
+
+            setTimeout(animateOnScroll, 500);
+
+            const form = document.querySelector('#contact form');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    alert('Merci pour votre message ! Notre équipe vous contactera bientôt.');
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Plateforme - La Grande École du Numérique</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">La Plateforme_</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li>
+                <li><a href="ai-school.html">AI School</a></li>
+                <li><a href="cyber-security-school.html">Cyber Security</a></li>
+                <li><a href="coding-school.html">Coding School</a></li>
+                <li><a href="digital-lab.html">Digital Lab</a></li>
+                <li><a href="executive-education.html">Executive Education</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button class="mobile-menu" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Page Contact -->
+    <div id="contact" class="page active">
+        <section class="hero">
+            <div class="container">
+                <h1>Contactez-nous</h1>
+                <p>Une question ? Un projet ? Notre équipe est là pour vous accompagner.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-form">
+                    <h2>Formulaire de Contact</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="formation">Formation d'intérêt</label>
+                            <select id="formation" name="formation">
+                                <option value="">Sélectionnez une formation</option>
+                                <option value="ai-school">AI School</option>
+                                <option value="cyber-security">Cyber Security School</option>
+                                <option value="coding-school">Coding School</option>
+                                <option value="digital-lab">Digital Lab</option>
+                                <option value="executive">Executive Education</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre projet ou vos questions..."></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">
+                            Envoyer le message
+                        </button>
+                    </form>
+                    <div id="formMessage" class="forMessage"></div>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Nos Campus</h3>
+                        <p><strong>Marseille (Siège)</strong><br>
+                        8 Rue d'Hozier, 13002 Marseille<br><br>
+                        <strong>Paris</strong><br>
+                        Station F, 5 Parvis Alan Turing<br><br>
+                        <strong>Lyon</strong><br>
+                        25 Rue de la République, 69002 Lyon</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-phone"></i></div>
+                        <h3>Téléphone</h3>
+                        <p><strong>Standard :</strong> +33 4 84 89 43 69<br>
+                        <strong>Admissions :</strong> +33 4 84 89 43 70<br>
+                        <strong>Entreprises :</strong> +33 4 84 89 43 71</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p><strong>Contact général :</strong><br>
+                        contact@laplateforme.io<br><br>
+                        <strong>Admissions :</strong><br>
+                        admissions@laplateforme.io<br><br>
+                        <strong>Entreprises :</strong><br>
+                        entreprises@laplateforme.io</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Formations</h4>
+                    <a href="ai-school.html">AI School</a>
+                    <a href="cyber-security-school.html">Cyber Security</a>
+                    <a href="coding-school.html">Coding School</a>
+                    <a href="digital-lab.html">Digital Lab</a>
+                    <a href="executive-education.html">Executive Education</a>
+                </div>
+                <div class="footer-section">
+                    <h4>À propos</h4>
+                    <a href="qui-sommes-nous.html">Qui sommes-nous</a>
+                    <a href="#">Nos valeurs</a>
+                    <a href="#">Notre équipe</a>
+                    <a href="#">Presse</a>
+                    <a href="#">Carrières</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Campus</h4>
+                    <a href="#">Marseille</a>
+                    <a href="#">Paris</a>
+                    <a href="#">Lyon</a>
+                    <a href="#">Toulouse</a>
+                    <a href="#">Lille</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="network">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="copy">&copy; 2025 La Plateforme. Tous droits réservés. | <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Animations au scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.card, .stat, .formation-card');
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('scroll-animate');
+                    setTimeout(() => {
+                        element.classList.add('visible');
+                    }, Math.random() * 300);
+                }
+            });
+        }
+
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const finalValue = stat.textContent;
+                const numericValue = parseInt(finalValue.replace(/[^0-9]/g, ''));
+                let currentValue = 0;
+                const increment = numericValue / 50;
+                const timer = setInterval(() => {
+                    currentValue += increment;
+                    if (currentValue >= numericValue) {
+                        currentValue = numericValue;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(currentValue) + finalValue.replace(/[0-9]/g, '');
+                }, 50);
+            });
+        }
+
+        const observerOptions = { threshold: 0.3, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    if (entry.target.classList.contains('stats')) animateStats();
+                }
+            });
+        }, observerOptions);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'all 0.8s ease';
+                observer.observe(section);
+            });
+
+            setTimeout(animateOnScroll, 500);
+
+            const form = document.querySelector('.contact-form form');
+            const formMessage = document.getElementById('formMessage');
+
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    formMessage.textContent = 'Merci pour votre message ! Notre équipe vous contactera bientôt.';
+                    formMessage.style.display = 'block';
+                    formMessage.style.opacity = '1';
+
+                    form.reset();
+
+                    setTimeout(() => {
+                        formMessage.style.transition = 'opacity 1s ease';
+                        formMessage.style.opacity = '0';
+                        setTimeout(() => {
+                            formMessage.style.display = 'none';
+                        }, 1000);
+                    }, 4000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
